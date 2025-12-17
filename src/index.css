@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+.nav-border{
+    box-shadow: 0px .5px;
+    padding: 4px;
+}
+
+.swiper-pagination{
+    position: relative;
+}
